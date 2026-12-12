@@ -20,6 +20,15 @@ Open to junior backend roles in India · MCA student at IGNOU
 | [Founder ranking](https://github.com/Prashant-Gupta2/cold-email-tool/blob/main/backend/ml-service/matcher.py) | A Python service combines TF-IDF and cosine similarity with shared skills, interests and role preferences. Each result includes reasons for the match. |
 | [Outreach demo](https://cold-email-tool-sigma.vercel.app) | Users can review drafts in React. Only the demo owner can send test emails, and they go to a designated inbox. |
 
+## Technical skills
+
+| Area | Technologies |
+| --- | --- |
+| **Backend** | ![Node.js](https://img.shields.io/badge/Node.js-307A38?style=flat-square&logo=nodedotjs&logoColor=white) ![Express](https://img.shields.io/badge/Express-30343B?style=flat-square&logo=express&logoColor=white) ![Socket.IO](https://img.shields.io/badge/Socket.IO-171717?style=flat-square&logo=socketdotio&logoColor=white) ![Python](https://img.shields.io/badge/Python-326C99?style=flat-square&logo=python&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-00796B?style=flat-square&logo=fastapi&logoColor=white) |
+| **Data & ML** | ![MongoDB](https://img.shields.io/badge/MongoDB-157347?style=flat-square&logo=mongodb&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-005C84?style=flat-square&logo=mysql&logoColor=white) ![Redis](https://img.shields.io/badge/Redis-B52220?style=flat-square&logo=redis&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-994900?style=flat-square&logo=scikitlearn&logoColor=white) |
+| **Frontend** | ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![React](https://img.shields.io/badge/React-202B38?style=flat-square&logo=react&logoColor=61DAFB) ![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-075985?style=flat-square&logo=tailwindcss&logoColor=67E8F9) |
+| **Deployment** | ![AWS EC2](https://img.shields.io/badge/AWS%20EC2-A84B00?style=flat-square) ![Amazon S3](https://img.shields.io/badge/Amazon%20S3-337523?style=flat-square) ![Render](https://img.shields.io/badge/Render-5145A5?style=flat-square&logo=render&logoColor=white) ![Vercel](https://img.shields.io/badge/Vercel-111111?style=flat-square&logo=vercel&logoColor=white) |
+
 ## More projects
 
 ### Mini Online Test
@@ -45,10 +54,3 @@ Store owners can spot low inventory across their organization. The dashboard che
 Gemini suggests a category from each expense description. Users can download spending reports stored in Amazon S3.
 
 [Repository](https://github.com/Prashant-Gupta2/signup_page) · [Expense categorization](https://github.com/Prashant-Gupta2/signup_page/blob/main/controllers/expenseController.js)
-
-## Tools I use
-
-- **Backend** &nbsp; Node.js · Express · Socket.IO · Python · FastAPI
-- **Data** &nbsp; MongoDB · MySQL · Redis · scikit-learn
-- **Frontend** &nbsp; JavaScript · React · Tailwind CSS
-- **Deployment** &nbsp; AWS EC2 · Amazon S3 · Render · Vercel
